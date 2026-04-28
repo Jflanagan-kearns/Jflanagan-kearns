@@ -33,6 +33,7 @@ I integrate GitHub Copilot and Microsoft Copilot into my daily development workf
 
 📫 Let's Connect
 https://linkedin.com/in/jarrodflanagan
+
 Jarrodf112@gmail.com
 
 Work samples are confidential due to client data at BNN — happy to walk through architecture decisions, pipeline designs, and outcomes in detail.
